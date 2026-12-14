@@ -1,7 +1,7 @@
 {
   "name": "LibreTV 源清单（自建自动更新）",
-  "version": "2026.12.13",
-  "exportedAt": "2026-12-13",
+  "version": "2026.12.14",
+  "exportedAt": "2026-12-14",
   "sources": [
     {
       "name": "量子资源",
@@ -162,10 +162,6 @@
     {
       "name": "zuidame",
       "url": "http://zuidazy.me/api.php/provide/vod"
-    },
-    {
-      "name": "巨量",
-      "url": "https://api.juliang.live/api/provide/vod"
     },
     {
       "name": "非凡资源",
