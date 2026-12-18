@@ -1,7 +1,7 @@
 {
   "name": "LibreTV 源清单（自建自动更新）",
-  "version": "2026.12.17",
-  "exportedAt": "2026-12-17",
+  "version": "2026.12.18",
+  "exportedAt": "2026-12-18",
   "sources": [
     {
       "name": "量子资源",
@@ -128,10 +128,6 @@
       "url": "https://lbapi9.com/api.php/provide/vod"
     },
     {
-      "name": "猫眼资源",
-      "url": "https://api.maoyanapi.top/api.php/provide/vod"
-    },
-    {
       "name": "cms_bfzy2",
       "url": "https://bfzy2.tv/api.php/provide/vod"
     },
@@ -166,6 +162,10 @@
     {
       "name": "itv_09",
       "url": "https://dd.jzcbed.xyz/api.php/provide/vod"
+    },
+    {
+      "name": "itv_10",
+      "url": "https://hong.hgyx.vip/api.php/provide/vod"
     },
     {
       "name": "itv_07",
