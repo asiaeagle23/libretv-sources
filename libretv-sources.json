@@ -1,7 +1,7 @@
 {
   "name": "LibreTV 源清单（自建自动更新）",
-  "version": "2026.12.19",
-  "exportedAt": "2026-12-19",
+  "version": "2026.12.20",
+  "exportedAt": "2026-12-20",
   "sources": [
     {
       "name": "量子资源",
@@ -263,7 +263,7 @@
   "liveSources": [
     {
       "name": "聚合直播（每日自动更新）",
-      "url": "https://raw.githubusercontent.com/erxuw196/libretv-sources/main/live/merged.m3u",
+      "url": "https://raw.githubusercontent.com/asiaeagle23/libretv-sources/main/live/merged.m3u",
       "epg": "http://epg.51zmt.top:8000/e.xml.gz"
     },
     {

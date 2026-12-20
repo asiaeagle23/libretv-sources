@@ -1,0 +1,143 @@
+{
+  "name": "LibreTV 直播源（仅直播，每日自动更新）",
+  "version": "2026.12.20",
+  "exportedAt": "2026-12-20",
+  "liveSources": [
+    {
+      "name": "聚合直播（每日自动更新）",
+      "url": "https://raw.githubusercontent.com/asiaeagle23/libretv-sources/main/live/merged.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "suxuang myIPTV",
+      "url": "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "裤佬直播",
+      "url": "https://iptv.445569.xyz/live.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "Kimentanm aptv",
+      "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "mzky checklist",
+      "url": "https://raw.githubusercontent.com/mzky/checklist/refs/heads/master/itvlist.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "YanG 集合",
+      "url": "https://iptv.yang-1989.xyz/playlist.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "虎牙一起看",
+      "url": "https://cdn.jsdelivr.net/gh/Kimentanm/aptv@refs/heads/master/m3u/yqk.m3u"
+    },
+    {
+      "name": "广播电台",
+      "url": "https://cdn.jsdelivr.net/gh/Kimentanm/aptv@master/m3u/radio.m3u"
+    },
+    {
+      "name": "iptv-org 中国",
+      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "iptv-org 中文",
+      "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "iptv-org 美国",
+      "url": "https://iptv-org.github.io/iptv/countries/us.m3u"
+    },
+    {
+      "name": "iptv-org 日本",
+      "url": "https://iptv-org.github.io/iptv/countries/jp.m3u"
+    },
+    {
+      "name": "iptv-org 韩国",
+      "url": "https://iptv-org.github.io/iptv/countries/kr.m3u"
+    },
+    {
+      "name": "iptv-org 香港",
+      "url": "https://iptv-org.github.io/iptv/countries/hk.m3u"
+    },
+    {
+      "name": "iptv-org 台湾",
+      "url": "https://iptv-org.github.io/iptv/countries/tw.m3u"
+    },
+    {
+      "name": "iptv-org 德国",
+      "url": "https://iptv-org.github.io/iptv/countries/de.m3u"
+    },
+    {
+      "name": "iptv-org 法国",
+      "url": "https://iptv-org.github.io/iptv/countries/fr.m3u"
+    },
+    {
+      "name": "iptv-org 加拿大",
+      "url": "https://iptv-org.github.io/iptv/countries/ca.m3u"
+    },
+    {
+      "name": "iptv-org 澳大利亚",
+      "url": "https://iptv-org.github.io/iptv/countries/au.m3u"
+    },
+    {
+      "name": "iptv-org 俄罗斯",
+      "url": "https://iptv-org.github.io/iptv/countries/ru.m3u"
+    },
+    {
+      "name": "裤佬 Twitch",
+      "url": "https://twitch.445569.xyz/live.m3u"
+    },
+    {
+      "name": "裤佬 TikTok",
+      "url": "https://tiktok.445569.xyz/live.m3u"
+    },
+    {
+      "name": "斗鱼一起看",
+      "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "B站直播",
+      "url": "https://sub.ottiptv.cc/bililive.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "YY轮播",
+      "url": "https://sub.ottiptv.cc/yylunbo.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "咪咕TV",
+      "url": "https://eastscreen.tv/iptvlist.php?token=N1pcBwAGHwkCAx8OTFhABgEFAA",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "综合直播1线",
+      "url": "http://193.123.86.190:14888/TV/iptv.php",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "PPV体育",
+      "url": "https://jsnzkpg4.pages.dev/https://www.korice.eu.org/ppv_m3u.php",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "世界杯",
+      "url": "https://ztha.top/TVBox/lib/fwc.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "Guovin",
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    }
+  ]
+}
