@@ -1,16 +1,23 @@
 # libretv-sources
 
-自建的 LibreTV 源清单，每天由 GitHub Actions 自动采集、实测、更新。产物：
+自建的 LibreTV 源清单（fork 自 [erxuw196/libretv-sources](https://github.com/erxuw196/libretv-sources)），每天由 GitHub Actions 自动采集、实测、更新。产物：
 
 | 文件 | 用途 |
 | --- | --- |
-| `libretv-sources.json` | LibreTV 订阅地址（标准 LibreTV-SourceList 格式） |
-| `live/merged.m3u` | 聚合后的直播 M3U（多源去重合并，LibreTV 直接订阅） |
+| `libretv-sources.json` | 合并订阅（点播 + 直播，标准 LibreTV-SourceList 格式） |
+| `libretv-vod.json` | 纯点播订阅（只含 `sources`） |
+| `libretv-live.json` | 纯直播订阅（只含 `liveSources`） |
+| `live/merged.m3u` | 聚合后的直播 M3U（多源去重合并，可直接给播放器） |
 
 订阅 raw 地址：
 
 ```
-https://raw.githubusercontent.com/erxuw196/libretv-sources/main/libretv-sources.json
+# 合并（点播 + 直播）
+https://raw.githubusercontent.com/asiaeagle23/libretv-sources/main/libretv-sources.json
+# 只要点播
+https://raw.githubusercontent.com/asiaeagle23/libretv-sources/main/libretv-vod.json
+# 只要直播
+https://raw.githubusercontent.com/asiaeagle23/libretv-sources/main/libretv-live.json
 ```
 
 ## 工作方式

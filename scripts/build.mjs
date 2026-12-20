@@ -218,7 +218,7 @@ await fs.mkdir(path.join(ROOT, 'live'), { recursive: true });
 await fs.writeFile(path.join(ROOT, 'live/merged.m3u'), m3uLines.join('\n') + '\n', 'utf8');
 
 // ---------- 汇总 ----------
-const repo = process.env.GITHUB_REPOSITORY ?? 'erxuw196/libretv-sources';
+const repo = process.env.GITHUB_REPOSITORY ?? 'asiaeagle23/libretv-sources';
 const branch = process.env.GITHUB_REF_NAME ?? 'main';
 const mergedRaw = `https://raw.githubusercontent.com/${repo}/${branch}/live/merged.m3u`;
 
@@ -235,5 +235,21 @@ const payload = {
   liveSources,
 };
 await fs.writeFile(path.join(ROOT, 'libretv-sources.json'), JSON.stringify(payload, null, 2) + '\n', 'utf8');
+
+// 拆分订阅：纯点播 / 纯直播（LibreTV-SourceList 规范允许只写 sources 或只写 liveSources）
+const vodOnly = {
+  name: 'LibreTV 点播源（仅点播，每日自动更新）',
+  version: payload.version,
+  exportedAt: payload.exportedAt,
+  sources: payload.sources,
+};
+const liveOnly = {
+  name: 'LibreTV 直播源（仅直播，每日自动更新）',
+  version: payload.version,
+  exportedAt: payload.exportedAt,
+  liveSources: payload.liveSources,
+};
+await fs.writeFile(path.join(ROOT, 'libretv-vod.json'), JSON.stringify(vodOnly, null, 2) + '\n', 'utf8');
+await fs.writeFile(path.join(ROOT, 'libretv-live.json'), JSON.stringify(liveOnly, null, 2) + '\n', 'utf8');
 
 console.log(`完成：点播 ${payload.sources.length} 个 / 直播源 ${payload.liveSources.length} 个（聚合频道 ${mergedCapped.length}）`);
